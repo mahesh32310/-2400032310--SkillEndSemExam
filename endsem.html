@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Feedback Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background: #f3f3f3;
+    }
+    .container {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      width: 500px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    label {
+      font-weight: bold;
+      margin-top: 10px;
+      display: block;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #aaa;
+    }
+    .rating input {
+      width: auto;
+    }
+    button {
+      background: #007bff;
+      color: white;
+      padding: 10px 20px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0059c9;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Student Feedback Form</h2>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+      
+      <label>Name (optional):</label>
+      <input type="text" name="name">
+
+      <label>Department / Class:</label>
+      <input type="text" name="class">
+
+      <label>Course / Subject:</label>
+      <input type="text" name="course">
+
+      <label>Instructor Name:</label>
+      <input type="text" name="instructor">
+
+      <label>Rate the Teaching Quality:</label>
+      <select name="teaching_quality">
+        <option value="1">1 - Poor</option>
+        <option value="2">2 - Fair</option>
+        <option value="3">3 - Good</option>
+        <option value="4">4 - Very Good</option>
+        <option value="5">5 - Excellent</option>
+      </select>
+
+      <label>Rate the Course Content:</label>
+      <select name="course_content">
+        <option value="1">1 - Poor</option>
+        <option value="2">2 - Fair</option>
+        <option value="3">3 - Good</option>
+        <option value="4">4 - Very Good</option>
+        <option value="5">5 - Excellent</option>
+      </select>
+
+      <label>What did you like the most?</label>
+      <textarea name="like_most" rows="3"></textarea>
+
+      <label>What can be improved?</label>
+      <textarea name="improvement" rows="3"></textarea>
+
+      <label>Additional Comments:</label>
+      <textarea name="comments" rows="3"></textarea>
+
+      <label>Upload File (optional):</label>
+      <input type="file" name="file_upload" accept=".pdf,.jpg,.png,.docx">
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
